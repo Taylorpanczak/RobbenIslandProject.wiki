@@ -1,1 +1,1 @@
-https://taylorpanczak.github.io/RobbenIslandProject/
+https://taylorpanczak.github.io/RobbenIslandProject/index.html
